@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronSoft</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00b2ff',
+                        dark: {
+                            100: '#cccccc',
+                            200: '#555555',
+                            300: '#0f1419',
+                            400: '#1b1e23',
+                            500: '#2a2e38',
+                            600: '#333333',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-dark-400 text-white font-sans">
+    <!-- Header Section -->
+    <header class="flex justify-between items-center py-5 px-4 md:px-10 bg-dark-300">
+        <div class="logo">
+            <img src="./rasmlar/logo.png" alt="IronSoft Logo" class="h-8 md:h-10">
+        </div>
+        <nav class="hidden md:block">
+            <ul class="flex space-x-4 md:space-x-6">
+                <li><a href="#" class="text-white hover:text-primary transition">Services</a></li>
+                <li><a href="#" class="text-white hover:text-primary transition">Our Works</a></li>
+                <li><a href="#" class="text-white hover:text-primary transition">About Us</a></li>
+                <li><a href="#" class="text-white hover:text-primary transition">Contact Us</a></li>
+                <a href="./index.html">Vision</a>
+            </ul>
+        </nav>
+        <div class="cta">
+            <a href="#" class="bg-primary text-white px-4 py-2 rounded text-sm md:text-base">Get Started</a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button class="md:hidden text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+        </button>
+    </header>
+
+    <!-- Main Banner Section -->
+    <section class="bg-dark-300 py-10 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="main-text md:w-1/2">
+                <h2 class="text-2xl md:text-4xl lg:text-5xl font-bold mb-4">Is Your Website Good Enough?</h2>
+                <a href="#" class="inline-block bg-white text-black px-4 py-2 rounded mb-6">Check this now!</a>
+            </div>
+
+            <div class="md:w-1/2">
+                <p class="text-center mb-4">They Trust Us</p>
+                <div class="flex flex-wrap justify-center gap-4 mb-8">
+                    <img src="./rasmlar/Logo Green 2.png" alt="Client Logo" class="h-8 md:h-10">
+                    <img src="./rasmlar/Sign Green 2.png" alt="Client Logo" class="h-8 md:h-10">
+                    <img src="./rasmlar/Group 25765.png" alt="Client Logo" class="h-8 md:h-10">
+                    <img src="./rasmlar/vivalogo 2.png" alt="Client Logo" class="h-8 md:h-10">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <div class="relative mb-2">
+                            <img src="./rasmlar/video 1.png" alt="Web Development" class="w-full rounded">
+                            <img src="./rasmlar/fi_5779971.png" alt="" class="absolute top-2 right-2 h-6">
+                        </div>
+                        <p>Web Development</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="relative mb-2">
+                            <img src="./rasmlar/video 2.png" alt="SEO Optimization" class="w-full rounded">
+                            <img src="./rasmlar/fi_6510078.png" alt="" class="absolute top-2 right-2 h-6">
+                        </div>
+                        <p>SEO Optimization</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="relative mb-2">
+                            <img src="./rasmlar/video 3.png" alt="PPC and SMM" class="w-full rounded">
+                            <img src="./rasmlar/fi_11060189.png" alt="" class="absolute top-2 right-2 h-6">
+                        </div>
+                        <p>PPC and SMM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why IronSoft Section -->
+    <section class="bg-dark-500 py-12 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-dark-100">Our advantages</p>
+            <h2 class="text-2xl md:text-3xl font-bold text-primary mb-4">Why IronSoft</h2>
+            <p class="max-w-3xl mx-auto mb-8">Team of 12 passionate engineers developing and setting with care to make
+                sure our clients are 100% happy.</p>
+            <p class="text-primary mb-10">more About us</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-dark-200 p-6 rounded-lg">
+                    <p class="italic mb-4">"I've worked with them several times and have always been happy with the
+                        results."</p>
+                    <img src="./rasmlar/Ellipse 8.png" alt="Olexander Danilkovych"
+                        class="mx-auto h-16 w-16 rounded-full mb-2">
+                    <h4 class="font-bold">Olexander Danilkovych</h4>
+                    <p class="text-sm mb-2">Co-owner of S-8 Trading</p>
+                    <div class="flex justify-center space-x-2">
+                        <img src="./rasmlar/ico_site.png" alt="Website" class="h-5">
+                        <img src="./rasmlar/ico_linkedin.png" alt="LinkedIn" class="h-5">
+                    </div>
+                </div>
+
+                <div class="bg-dark-200 p-6 rounded-lg">
+                    <p class="italic mb-4">"We were impressed by how promptly they could go from approval of the project
+                        to delivering final outputs."</p>
+                    <img src="./rasmlar/Ellipse 8 (1).png" alt="Vitaliy Stetsenko"
+                        class="mx-auto h-16 w-16 rounded-full mb-2">
+                    <h4 class="font-bold">Vitaliy Stetsenko</h4>
+                    <p class="text-sm mb-2">Founder of Vital Interiors</p>
+                    <div class="flex justify-center space-x-2">
+                        <img src="./rasmlar/ico_site.png" alt="Website" class="h-5">
+                        <img src="./rasmlar/ico_linkedin.png" alt="LinkedIn" class="h-5">
+                    </div>
+                </div>
+
+                <div class="bg-dark-200 p-6 rounded-lg">
+                    <p class="italic mb-4">"Their team really listens and researches the best ways to make our
+                        partnership the best it can possibly be."</p>
+                    <img src="./rasmlar/Ellipse 8 (2).png" alt="Oleg Bolebrukh"
+                        class="mx-auto h-16 w-16 rounded-full mb-2">
+                    <h4 class="font-bold">Oleg Bolebrukh</h4>
+                    <p class="text-sm mb-2">Founder of Trident Modular</p>
+                    <div class="flex justify-center space-x-2">
+                        <img src="./rasmlar/ico_site.png" alt="Website" class="h-5">
+                        <img src="./rasmlar/ico_linkedin.png" alt="LinkedIn" class="h-5">
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-left">
+                <div class="text-center md:text-left">
+                    <img src="./rasmlar/04..png" alt="Process Icon" class="mx-auto md:mx-0 mb-4 h-12">
+                    <h3 class="text-xl font-bold mb-2">Highly process-oriented</h3>
+                    <p>We follow battle-tested, unique processes for everything that we do, ensuring high-quality,
+                        efficient, and debt-free delivery</p>
+                </div>
+
+                <div class="text-center md:text-left">
+                    <img src="./rasmlar/05..png" alt="Excellence Icon" class="mx-auto md:mx-0 mb-4 h-12">
+                    <h3 class="text-xl font-bold mb-2">Technical excellence</h3>
+                    <p>Our engineering practices will bring website and marketing craftsmanship, quality, and
+                        consistency to the table, all in a flexible state to guarantee ever-changing requirements.</p>
+                </div>
+
+                <div class="text-center md:text-left">
+                    <img src="./rasmlar/06..png" alt="Transparency Icon" class="mx-auto md:mx-0 mb-4 h-12">
+                    <h3 class="text-xl font-bold mb-2">Full transparency</h3>
+                    <p>We provide transparent and clear communication, project management, and budgeting.</p>
+                </div>
+            </div>
+
+            <button class="bg-primary text-white px-6 py-3 rounded font-medium">Get a free consultation</button>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="bg-dark-500 py-12 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-dark-100">Our Projects</p>
+            <h2 class="text-2xl md:text-3xl font-bold text-primary mb-4">Case studies</h2>
+            <p class="max-w-3xl mx-auto mb-8">When it comes to creating a high quality website and adjusting the
+                marketing strategy, experience matters a lot. Explore our portfolio to view some of the projects we've
+                successfully completed!</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-dark-600 p-4 rounded-lg">
+                    <img src="./rasmlar/1.png" alt="Project 1" class="w-full rounded mb-4">
+                    <p class="mb-2">Modern look for the software development company</p>
+                    <span class="text-primary text-sm">WordPress, PWA</span>
+                </div>
+
+                <div class="bg-dark-600 p-4 rounded-lg">
+                    <img src="./rasmlar/5.png" alt="Project 2" class="w-full rounded mb-4">
+                    <p class="mb-2">Corporate website for an assemble modular houses enterprise</p>
+                    <span class="text-primary text-sm">Building Style Guide, React</span>
+                </div>
+
+                <div class="bg-dark-600 p-4 rounded-lg">
+                    <img src="./rasmlar/3.png" alt="Project 3" class="w-full rounded mb-4">
+                    <p class="mb-2">Corporate website for an assemble modular houses enterprise</p>
+                    <span class="text-primary text-sm">WordPress, PWA</span>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <div class="bg-dark-600 p-4 rounded-lg max-w-md mx-auto">
+                    <img src="./rasmlar/4.png" alt="Project 4" class="w-full rounded mb-4">
+                    <p class="mb-2">Modern look for the software development company</p>
+                    <span class="text-primary text-sm">WordPress, PWA</span>
+                </div>
+            </div>
+
+            <img src="./rasmlar/pagination.png" alt="Pagination" class="mx-auto mb-6">
+
+            <a href="#" class="text-primary font-medium inline-flex items-center">
+                See More <span class="ml-1">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section class="bg-dark-500 py-12 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold text-primary text-center mb-4">Our Services</h2>
+            <p class="text-center max-w-3xl mx-auto mb-8">Partners in every phase of the product lifecycle</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-dark-200 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Web Development</h3>
+                    <p class="mb-4">The visualized product concept is being implemented and executed...</p>
+                    <a href="#" class="text-primary font-medium inline-flex items-center">
+                        Learn more <span class="ml-1">→</span>
+                    </a>
+                </div>
+
+                <div class="bg-dark-200 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">SEO Optimization</h3>
+                    <p class="mb-4">The work on a digital project continues after deployment...</p>
+                    <a href="#" class="text-primary font-medium inline-flex items-center">
+                        Learn more <span class="ml-1">→</span>
+                    </a>
+                </div>
+
+                <div class="bg-dark-200 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">PCC, SMM</h3>
+                    <p class="mb-4">Our Paid Media efforts engage audiences when they are most receptive...</p>
+                    <a href="#" class="text-primary font-medium inline-flex items-center">
+                        Learn more <span class="ml-1">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 mb-12">
+                <div>
+                    <img src="./rasmlar/Rectangle 3287.png" alt="Product Design" class="w-full rounded mb-6">
+                    <h2 class="text-2xl font-bold mb-4">Product Design</h2>
+                    <p class="mb-6">Product design is where we bring the idea to life with a functional and aesthetic
+                        touch. We will use our creative and technical skills to create an attractive digital product
+                        that will convert potential users into loyal customers.</p>
+
+                    <div class="mb-6">
+                        <p class="font-bold mb-2">USER EXPERIENCE DESIGN</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">User Flows</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Wireframing</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">UX Writing</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Prototyping</button>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <p class="font-bold mb-2">USER INTERFACE DESIGN</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">UI Responsive Design</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Micro Interactions</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="font-bold mb-2">BRANDING</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Building Style Guide</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Unique assets & animations</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <img src="./rasmlar/Rectangle 3288.png" alt="Web Development" class="w-full rounded mb-6">
+                    <h2 class="text-2xl font-bold mb-4">Web Development</h2>
+                    <p class="mb-6">The goal of front-end development is to create an intuitive and enjoyable experience
+                        for the end user. We will ensure that everything is accurately displayed, with proper alignment
+                        on various devices, and presented exactly as intended.</p>
+
+                    <div class="mb-6">
+                        <p class="font-bold mb-2">FRONT-END DEVELOPMENT</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">HTML CSS JS</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">React</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Next.js</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Wordpress</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">PWA</button>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <p class="font-bold mb-2">BACK-END DEVELOPMENT</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Node.js</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">PHP</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">API Integration</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="font-bold mb-2">QUALITY ASSURANCE</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Manual acceptance tests</button>
+                            <button class="bg-dark-200 px-3 py-1 rounded text-sm">Automated unit tests</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="py-12 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold text-primary text-center mb-8">Blog</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="blog-post">
+                    <img src="./rasmlar/Card_blog (4).png" alt="Blog 1" class="w-full rounded mb-4">
+                    <p class="font-medium mb-2">IKEA.com — the problems with static content</p>
+                    <p class="text-dark-100 mb-3">In my previous blog post, I wrote about the history of IKEA.com...</p>
+                    <p class="text-sm text-dark-100">12.08.23</p>
+                </div>
+
+                <div class="blog-post">
+                    <img src="./rasmlar/Card_blog (3).png" alt="Blog 2" class="w-full rounded mb-4">
+                    <p class="font-medium mb-2">IKEA.com — the problems with static content</p>
+                    <p class="text-dark-100 mb-3">In my previous blog post, I wrote about the history of IKEA.com...</p>
+                    <p class="text-sm text-dark-100">12.08.23</p>
+                </div>
+
+                <div class="blog-post">
+                    <img src="./rasmlar/Card_blog (2).png" alt="Blog 3" class="w-full rounded mb-4">
+                    <p class="font-medium mb-2">IKEA.com — the problems with static content</p>
+                    <p class="text-dark-100 mb-3">In my previous blog post, I wrote about the history of IKEA.com...</p>
+                    <p class="text-sm text-dark-100">12.08.23</p>
+                </div>
+
+                <div class="blog-post">
+                    <img src="./rasmlar/Card_blog (1).png" alt="Blog 4" class="w-full rounded mb-4">
+                    <p class="font-medium mb-2">IKEA.com — the problems with static content</p>
+                    <p class="text-dark-100 mb-3">In my previous blog post, I wrote about the history of IKEA.com...</p>
+                    <p class="text-sm text-dark-100">12.08.23</p>
+                </div>
+
+                <div class="blog-post">
+                    <img src="./rasmlar/Card_blog.png" alt="Blog 5" class="w-full rounded mb-4">
+                    <p class="font-medium mb-2">IKEA.com — the problems with static content</p>
+                    <p class="text-dark-100 mb-3">In my previous blog post, I wrote about the history of IKEA.com...</p>
+                    <p class="text-sm text-dark-100">12.08.23</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-12 px-4 md:px-8">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold text-primary text-center mb-8">FAQ</h2>
+
+            <div class="space-y-4">
+                <div class="bg-dark-200 p-4 rounded">
+                    <p class="font-medium">Do you have all your team in-house?</p>
+                </div>
+
+                <div class="bg-dark-200 p-4 rounded">
+                    <p class="font-medium">How can I get a quote for my project?</p>
+                </div>
+
+                <div class="bg-dark-200 p-4 rounded">
+                    <p class="font-medium">How can I control the project?</p>
+                </div>
+
+                <div class="bg-dark-200 p-4 rounded">
+                    <p class="font-medium">Who can recommend your software agency?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-12 px-4 md:px-8 bg-dark-500">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold text-primary text-center mb-8">Tell us about your amazing project
+            </h2>
+
+            <form class="space-y-4">
+                <input type="text" placeholder="Name" class="w-full p-3 rounded bg-dark-200 border-none text-white">
+                <input type="email" placeholder="Email" class="w-full p-3 rounded bg-dark-200 border-none text-white">
+                <input type="tel" placeholder="Phone" class="w-full p-3 rounded bg-dark-200 border-none text-white">
+                <textarea placeholder="Message"
+                    class="w-full p-3 rounded bg-dark-200 border-none text-white h-32"></textarea>
+
+                <div class="flex items-center">
+                    <input type="checkbox" id="privacy-policy" class="mr-2">
+                    <label for="privacy-policy" class="text-sm">I agree to the Privacy Policy</label>
+                </div>
+
+                <button class="w-full bg-primary text-white py-3 rounded font-medium">Get a free consultation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-300 py-8 px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+            <div class="logo">
+                <img src="./rasmlar/logo.png" alt="IronSoft Logo" class="h-8">
+            </div>
+            <ul class="flex flex-wrap justify-center gap-4 md:gap-[30px] text-sm">
+                <li class="cursor-pointer hover:text-primary transition">Services</li>
+                <li class="cursor-pointer hover:text-primary transition">Our works</li>
+                <li class="cursor-pointer hover:text-primary transition">About us</li>
+                <li class="cursor-pointer hover:text-primary transition">Contact us</li>
+            </ul>
+            <div class="flex gap-4">
+                <img src="./rasmlar/ico_fb.png" alt="Facebook" class="h-6 cursor-pointer">
+                <img src="./rasmlar/ico_linked.png" alt="LinkedIn" class="h-6 cursor-pointer">
+            </div>
+        </div>
+        <div class="text-center text-xs text-gray-400 mt-6">© IRONSOFT, ALL RIGHTS RESERVED</div>
+    </footer>
+</body>
+
+</html>

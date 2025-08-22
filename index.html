@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IronSoft Case Studies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0097e6',
+                        dark: {
+                            100: '#1a1f2c',
+                            200: '#101522',
+                            300: '#0b0f1a',
+                            400: '#0d1117',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-dark-400 text-white font-sans">
+    <!-- Header -->
+    <header class="flex flex-col sm:flex-row justify-between items-center px-4 sm:px-[60px] py-5 bg-dark-300 gap-4">
+        <div class="logo flex items-center gap-2">
+            <img src="./rasmlar/LOGO+[Converted] 1.png" alt="IronSoft Logo" class="h-8">
+            <p class="text-sm hidden sm:block">Home / Our Works</p>
+        </div>
+        <nav>
+            <ul class="flex flex-wrap justify-center gap-3 sm:gap-[30px] text-sm sm:text-base">
+                <li class="cursor-pointer hover:text-primary transition">Services</li>
+                <li class="cursor-pointer hover:text-primary transition">Our works</li>
+                <li class="cursor-pointer hover:text-primary transition">About us</li>
+                <li class="cursor-pointer hover:text-primary transition">Contact us</li>
+                <a href="./index1.html">Vision</a>
+            </ul>
+        </nav>
+        <button
+            class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition mt-2 sm:mt-0 w-full sm:w-auto text-center">Get
+            Started</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero py-10 px-4 text-center">
+        <div class="container max-w-4xl mx-auto">
+            <p class="text-primary text-sm uppercase mb-2">Our projects</p>
+            <h1 class="text-3xl sm:text-4xl font-bold mb-4">Case studies</h1>
+            <p class="text-gray-300 text-sm sm:text-base mb-8">We believe that great products cannot happen without
+                passion, intelligence, and personal commitment, and it is demonstrated by our portfolio that passion
+                different customers all over the world, industries, and target audiences.</p>
+        </div>
+        <div class="filters flex flex-col sm:flex-row justify-center gap-3 mb-8">
+            <button
+                class="filter-btn bg-dark-100 text-white px-4 py-2 rounded-lg flex items-center justify-center gap-2 text-sm">
+                <img src="./rasmlar/fi_8904089.png" alt="Filter" class="h-4"> ALL CATEGORIES <img
+                    src="./rasmlar/fi_54785.png" alt="Dropdown" class="h-4">
+            </button>
+            <button
+                class="filter-btn bg-dark-100 text-white px-4 py-2 rounded-lg flex items-center justify-center gap-2 text-sm">
+                <img src="./rasmlar/fi_8904089.png" alt="Filter" class="h-4"> ALL TECHNOLOGIES <img
+                    src="./rasmlar/fi_54785.png" alt="Dropdown" class="h-4">
+            </button>
+        </div>
+    </section>
+
+    <!-- Project Cards -->
+    <section class="projects-grid px-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+            <!-- Card 1 -->
+            <div class="card bg-dark-100 rounded-xl p-5">
+                <img src="./rasmlar/2.png" alt="Project 1" class="w-full rounded-xl mb-4">
+                <div class="tags flex flex-wrap gap-2 mb-3">
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">WORDPRESS</span>
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">PWA</span>
+                </div>
+                <h3 class="font-semibold">Modern look for the software development company</h3>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card bg-dark-100 rounded-xl p-5">
+                <img src="./rasmlar/3.png" alt="Project 2" class="w-full rounded-xl mb-4">
+                <div class="tags flex flex-wrap gap-2 mb-3">
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">BUILDING STYLE GUIDE</span>
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">REACT</span>
+                </div>
+                <h3 class="font-semibold">Corporate website for a modular houses enterprise</h3>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card bg-dark-100 rounded-xl p-5">
+                <img src="./rasmlar/8.png" alt="Project 3" class="w-full rounded-xl mb-4">
+                <div class="tags flex flex-wrap gap-2 mb-3">
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">WORDPRESS</span>
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">PWA</span>
+                </div>
+                <h3 class="font-semibold">Modern look for the software development company</h3>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card bg-dark-100 rounded-xl p-5">
+                <img src="./rasmlar/7.png" alt="Project 4" class="w-full rounded-xl mb-4">
+                <div class="tags flex flex-wrap gap-2 mb-3">
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">BUILDING STYLE GUIDE</span>
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">REACT</span>
+                </div>
+                <h3 class="font-semibold">Corporate website for a modular houses enterprise</h3>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card bg-dark-100 rounded-xl p-5">
+                <img src="./rasmlar/5.png" alt="Project 5" class="w-full rounded-xl mb-4">
+                <div class="tags flex flex-wrap gap-2 mb-3">
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">WORDPRESS</span>
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">PWA</span>
+                </div>
+                <h3 class="font-semibold">Modern look for the software development company</h3>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card bg-dark-100 rounded-xl p-5">
+                <img src="./rasmlar/6.png" alt="Project 6" class="w-full rounded-xl mb-4">
+                <div class="tags flex flex-wrap gap-2 mb-3">
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">BUILDING STYLE GUIDE</span>
+                    <span class="bg-gray-700 text-xs px-3 py-1 rounded">REACT</span>
+                </div>
+                <h3 class="font-semibold">Corporate website for a modular houses enterprise</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- See More Button -->
+    <div class="see-more text-center my-10">
+        <button class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-blue-600 transition">See more →</button>
+    </div>
+
+    <!-- Contact Form -->
+    <section class="contact-form bg-dark-200 py-16 px-4">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-8"><span class="text-primary">Tell us</span> about your amazing
+                project</h2>
+            <form class="flex flex-col gap-4">
+                <input type="text" placeholder="Name" class="p-3 rounded-lg text-dark-400">
+                <input type="email" placeholder="Email" class="p-3 rounded-lg text-dark-400">
+                <input type="tel" placeholder="Phone" class="p-3 rounded-lg text-dark-400">
+                <textarea placeholder="Message" class="p-3 rounded-lg text-dark-400 h-32"></textarea>
+                <label class="flex items-center gap-2 text-sm self-start">
+                    <input type="checkbox" class="w-4 h-4">
+                    I agree to the Privacy Policy
+                </label>
+                <button class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-blue-600 transition mt-4">Get a free
+                    consultation →</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark-300 py-8 px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+            <div class="logo">
+                <img src="./rasmlar/logo.png" alt="IronSoft Logo" class="h-8">
+            </div>
+            <ul class="flex flex-wrap justify-center gap-4 md:gap-[30px] text-sm">
+                <li class="cursor-pointer hover:text-primary transition">Services</li>
+                <li class="cursor-pointer hover:text-primary transition">Our works</li>
+                <li class="cursor-pointer hover:text-primary transition">About us</li>
+                <li class="cursor-pointer hover:text-primary transition">Contact us</li>
+            </ul>
+            <div class="flex gap-4">
+                <img src="./rasmlar/ico_fb.png" alt="Facebook" class="h-6 cursor-pointer">
+                <img src="./rasmlar/ico_linked.png" alt="LinkedIn" class="h-6 cursor-pointer">
+            </div>
+        </div>
+        <div class="text-center text-xs text-gray-400 mt-6">© IRONSOFT, ALL RIGHTS RESERVED</div>
+    </footer>
+</body>
+
+</html>
